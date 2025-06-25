@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { ICounter } from "./ICounter";
 import { ethers } from "ethers";
 
-const contractAddress = "0xa6e41ffd769491a42a6e5ce453259b93983a22ef";
+const contractAddress = "0x4a2ba922052ba54e29c5417bc979daaf7d5fe4f4";
 const provider = new ethers.JsonRpcProvider("http://localhost:8547/");
 const privateKey = "0xb6b15c8cb491557369f3c7d2c287b053eb229daa9c22138887752191c9520659";
 const signer = new ethers.Wallet(privateKey, provider);
